@@ -583,6 +583,11 @@
 	"SettingsPanelReloadReminderStartRepeat" : "Reload Reminder repeats every",
 	"SettingsPanelReloadReminderStartRepeatTip" : "Show the reminder every specific time after first one, 0 = only once",
 	"SettingsPanelPortSoundNotifyEventOnly" : "Home Port Notification for Event Map Change Only",
+	"SettingsPanelHost" : "Panel Host",
+	"SettingsPanelHostTip" : "EXPERIMENTAL: \"Below the game\" and \"Popup window\" are not stable. Some panel features can be missing or broken. Use DevTools if something goes wrong.",
+	"SettingsPanelHostDevtools" : "DevTools",
+	"SettingsPanelHostEmbed" : "Below the game",
+	"SettingsPanelHostPopup" : "Popup window",
 	
 	"SettingsChuuiWarningDangerousFeature" : "Are you sure that you really want to change this?\nAny risks that you're attempting is beyond KC3\u6539's responsibility.\n\nMake sure you're know what to do before.",
 	"SettingsErrorNG" : "Saved!",
@@ -1037,6 +1042,7 @@
 	
 	"PanelWaitActions" : "Waiting for game actions...",
 	"PanelErrorStorage" : "Your Chrome's localStorage is disabled in your settings. KC3\u6539 needs this feature. <a href=\"http://stackoverflow.com/a/26671889/483704\" target=\"_blank\">See how to enable this</a>.",
+	"PanelHostIdle" : "Panel host is \"{0}\" in the settings. This panel is idle.",
 	
 	"MapNameWorld1" : "World 1",
 	"MapNameWorld2" : "World 2",

@@ -1851,6 +1851,12 @@
         "desc": "Sortie Amagiri Kai Ni+, Sagiri Kai Ni and up to 4 additional ships to [W5-1], [W5-3], [W5-4] and [W5-6-Z]. S-Rank each boss node.",
         "memo": "\u27a3Rewards:\n\u00B6First choice: Either three Arsenal Resource OR twentyeight Development Materials OR three Type 3 Active Sonars\n\u00B6Second choice: Either three New Model Armament Materials OR a \u2605max 12.7cm Twin Gun Mount Model B Kai 2 OR three Medals"
     },
+    "1054": {
+        "code": "B219",
+        "name": "Remodeled Destroyer Tokitsukaze Kai Ni, Deploy to the Frontlines!",
+        "desc": "Sortie Tokitsukaze Kai Ni as flagship, Amatsukaze Kai Ni or Yukikaze Kai Ni as second ship and up to 4 additional ships to [W1-4], [W2-5], [W5-3], [W5-4] and [W7-4]. S-Rank each boss node.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either thirteen Screws OR three Medals OR two \u26057 Type 13 Air Radars\n\u00B6Second choice: Either two \u26053 12.7cm Twin Gun Mount Model C Kai 2 OR eightyeight Flamethrowers OR a 12.7cm Twin Gun Mount Model C Kai 3"
+    },
 
 
 
@@ -4573,28 +4579,32 @@
         "memo": "\u27a3Rewards:\n\u00B6First choice: Either an Irako OR three Development Materials\n\u00B6Second choice: Either two Screws OR three Buckets"
     },
     "962": {
-        "code": "2512B1",
-        "name": "[Christmas] Merry Xmas Destroyer Squadron, Weigh Anchor!",
-        "desc": "Sortie any 4 of Hagikaze, Oyashio, Arare, Oboro, Sazanami, Ushio, Akebono, Yuugumo, Hayanami, Hamanami, Makinami, Kishinami, Sagiri and Johnston, and up to 2 additional ships to [W1-1] and [W1-3]. S-Rank each boss node three times.",
-        "memo": "\u27a3Rewards:\n\u00B6First choice: Either a Present Box OR a New Model Armament Materials\n\u00B6Second choice: Either twelve Development Materials OR four Screws OR a Furniture Fairy"
+        "code": "2612B1",
+        "name": "[Christmas] Merry Xmas Recon Squadron, Weigh Anchor!",
+        "desc": "Sortie any 4 of Hagikaze, Kagerou, Oyashio, Hatsukaze, Ushio, Akebono, Yuugumo, Hayanami, Hamanami, Mizuho, Heian Maru, Hie Maru, Jingei, Chougei, Arare and Sagiri, and up to 2 additional ships to [W1-2] and [W1-3]. S-Rank each boss node four times.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either a New Model Armament Materials OR a Present Box OR an Arsenal Resource\n\u00B6Second choice: Either fifteen Development Materials OR four Screws OR a Furniture Fairy",
+        "hash": 1025451417
     },
     "963": {
-        "code": "2512B2",
-        "name": "[Christmas] Holy Night Special Fleet, to the Nansei Islands!",
-        "desc": "Sortie any 2 of Asahi, Akashi, Souya, Kamoi, Taigei (not Ryuuhou), Hayasui, Jingei, Chougei, Heian Maru, Mizuho, Kumano Maru and Yamashio Maru, one as flagship, and up to 4 additional ships to [W1-2] and [W2-1]. S-Rank each boss node twice.",
-        "memo": "\u27a3Rewards:\n\u00B6First choice: Either two Daihatsu Landing Craft OR a New Model Armament Materials OR six Buckets\n\u00B6Second choice: Either a Reinforcement Expansion OR eighteen Development Materials OR a Medal"
+        "code": "2612B2",
+        "name": "[Christmas] Holy Night Cruiser Fleet, to the Nansei Islands!",
+        "desc": "Sortie any 2 of Suzuya, Kumano, Kinugasa, Naka, Kuma, Sakawa, Yahagi Kai Ni+, Tone Kai Ni, Chikuma Kai Ni, Sheffield, Atlanta and Gotland, one as flagship, and up to 4 additional ships to [W2-2], [W2-3] and [W2-4]. S-Rank each boss node twice.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either three New Model Artillery Armament Materials OR three Medals OR thirty Buckets\n\u00B6Second choice: Either three New Model Armament Materials OR three Latest Overseas Warship Technology OR an Action Report",
+        "hash": 1491037066
     },
     "964": {
-        "code": "2512B3",
-        "name": "[Christmas] Xmas Battleship Squadron, Advance with Dignity!",
-        "desc": "Sortie any 2 of Warspite, Valiant, Nevada, Littorio and Jean Bart, one as flagship, and up to 4 additional ships to [W2-3], [W2-4] and [W5-1]. S-Rank each boss node twice.",
-        "memo": "\u27a3Rewards:\n\u00B6First choice: Either three New Model Artillery Armament Materials OR two \u26052 14inch/45 Triple Gun Mounts OR a \u26055 15.2cm Triple Gun Mount\n\u00B6Second choice: Either a \u26052 38.1cm Mk.I/N Twin Gun Mount Kai OR eight Screws OR a 38cm Quadruple Gun Mount Kai"
+        "code": "2612B3",
+        "name": "[Christmas] Xmas Patrol Unit, Maintain Strict Vigilance!",
+        "desc": "Sortie any 2 of Norge, Eidsvold, Vautour, Hirato, Fukae, Sado, Etorofu, Asagumo, Yamagumo, Nosaki, Kaiboukan No.4, Kaiboukan No.22 and Kaiboukan No.30, one as flagship, and up to 4 additional ships to [W1-5] and [W2-1]. S-Rank each boss node three times.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either two \u26059 Type 3 Active Sonars OR a Blueprint OR forty Flamethrowers\n\u00B6Second choice: Either three Arsenal Resources OR two Reinforcement Expansions OR fortyeight Flamethrowers",
+        "hash": 1089933358
     },
     "965": {
-        "code": "2512B4",
-        "name": "[Christmas] Xmas Cruiser-class, Wreak Havoc This Winter Too!",
-        "desc": "Sortie any 3 of Kinugasa, Suzuya, Kumano, Ooyodo, Kuma, Kashima, Yahagi Kai Ni+, Sakawa, Sheffield and Atlanta, and up to 3 additional ships to [W2-2], [W5-3] and [W5-5]. S-Rank each boss node twice.",
-        "memo": "\u27a3Rewards:\n\u00B6First choice: Either two Latest Overseas Warship Technology OR twentyfour Buckets OR thirty Development Materials\n\u00B6Second choice: Either two Action Reports OR a \u26054 Type 22 Surface Radar Kai 4 (Calibrated Late Model) OR four Medals"
+        "code": "2612B4",
+        "name": "[Christmas] Xmas Task Force, Unstoppable!",
+        "desc": "Sortie any 3 of Béarn, Ranger, Langley, Shoukaku, Zuikaku, Comdt. Teste and Johnston, one as flagship, and up to 3 additional ships to [W2-5], [W3-5] and [W4-5]. S-Rank each boss node twice.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either two Latest Overseas Warship Technology OR two Arsenal Resources OR thirty Development Materials\n\u00B6Second choice: Either fiftyfive Flamethrowers OR four Hangar Expansions OR two Action Reports",
+        "hash": 402229282
     },
     "910": {
         "code": "2312B1",

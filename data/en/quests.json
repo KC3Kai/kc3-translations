@@ -3810,6 +3810,12 @@
         "desc": "Have 60 Development Materials, 2 New Model Armament Materials and 2 Arsenal Resource. Set a flagship with 2 61cm Quintuple (Oxygen) Torpedo Mounts in her first and second slots, and a \u2605max 61cm Quadruple (Oxygen) Torpedo Mount in her third slot. Scrap 10 61cm Quadruple Torpedo Mounts.",
         "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards 2 \u2605max 61cm Quintuple (Oxygen) Torpedo Mounts and either +6 Equipment Slots OR a \u26054 61cm Quadruple (Oxygen) Torpedo Mount Late Model OR twentyeight Flamethrowers"
     },
+    "1173": {
+        "code": "F145",
+        "name": "Strengthening Night Battle Assault Equipment II",
+        "desc": "Have 88 Development Materials, 4 New Model Armament Materials and 4 Arsenal Resource. Set Fubuki Kai San Go (Type 6) as secretary with a \u2605max 61cm Quadruple (Oxygen) Torpedo Mount Late Model in her first slot. Scrap 8 61cm Quadruple Torpedo Mounts and 8 61cm Quadruple (Oxygen) Torpedo Mounts.",
+        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards a 61cm Quadruple (Oxygen) Torpedo Mount Model 5 Kai 3"
+    },
 
 
 
@@ -4581,7 +4587,7 @@
     "962": {
         "code": "2612B1",
         "name": "[Christmas] Merry Xmas Recon Squadron, Weigh Anchor!",
-        "desc": "Sortie any 4 of Hagikaze, Kagerou, Oyashio, Hatsukaze, Ushio, Akebono, Yuugumo, Hayanami, Hamanami, Mizuho, Heian Maru, Hie Maru, Jingei, Chougei, Arare and Sagiri, and up to 2 additional ships to [W1-2] and [W1-3]. S-Rank each boss node four times.",
+        "desc": "Sortie any 4 of Hagikaze, Kagerou, Oyashio, Hatsukaze, Ushio, Akebono, Yuugumo, Hayanami, Hamanami, Mizuho, Heian Maru, Hie Maru, Jingei, Chougei, Arare and Sagiri, and up to 2 additional ships to [W1-2] and [W1-3]. A-Rank+ each boss node four times.",
         "memo": "\u27a3Rewards:\n\u00B6First choice: Either a New Model Armament Materials OR a Present Box OR an Arsenal Resource\n\u00B6Second choice: Either fifteen Development Materials OR four Screws OR a Furniture Fairy",
         "hash": 1025451417
     },
@@ -4631,34 +4637,39 @@
         "memo": "\u2718Consumes the equipment, items and resources.\n\u27a3Rewards a \u26052 Prototype Myoujou (Supplementary Prototype)\n\u00B6First choice: Either 2025 Bauxite OR a Prototype Myoujou (Supplementary Prototype) OR eight Screws\n\u00B6Second choice: Either a Prototype Keiun (Carrier-based Reconnaissance Model) OR a \u26054 Prototype Myoujou (Supplementary Prototype) OR a Blueprint"
     },
     "1024": {
-        "code": "2512B5",
-        "name": "[End-Of-Year] Sortie! Coastal Defense Battleship, Maritime Combat Patrol!",
-        "desc": "Sortie Thonburi as flagship and up to 5 additional ships, OR 2 Norge-class, one as flagship, and up to 4 additional ships to to [W1-3], [W1-4], [W2-1] and [W3-1]. A-Rank+ each boss node.",
-        "memo": "\u27a3Rewards:\n\u00B6First choice: Either two Emergency Repair Personnel OR three Screws OR a New Model Armament Materials\n\u00B6Second choice: Either a \u26058 20.3cm Twin Gun Mount OR a \u26056 Skilled Lookouts OR two Medals"
+        "code": "2612B5",
+        "name": "[End-of-Year] Deep-cleaning Squad, Maritime Combat Patrol!",
+        "desc": "Sortie Akebono as flagship, 2 DD and up to 3 additional ships, OR Tsushima as flagship, a DE and up to 4 additional ships to to [W1-3], [W1-5], [W2-1] and [W3-1]. S-Rank each boss node.",
+        "memo": "\u27a3Rewards:\n\u00B6First choice: Either three Combat Rations OR three Screws OR a New Model Armament Materials\n\u00B6Second choice: Either four Type 13 Air Radars OR a \u26056 Skilled Lookouts OR two Medals",
+        "hash": -1218519704
     },
     "361": {
-        "code": "2512C1",
-        "name": "[End-Of-Year] Maritime Escort Force, Special Exercises!",
-        "desc": "Set the flagship with 2 Emergency Repair Personnel in her first and second slot, then secure 4 S-Rank victories in Exercises within the same day using a CVL, 4 DD and up to 1 additional ship, OR 2 DE and up to 4 additional ships in Fleet 1.",
-        "memo": "You must use fleet 1.\n\u2718Consumes the equipment.\n\u27a3Rewards two Emergency Repair Goddesses\n\u00B6First choice: Either four Combat Rations OR four Screws OR four Type 94 Depth Charge Projectors\n\u00B6Second choice: Either a \u26054 Type 2 Depth Charge OR six Type 3 Depth Charge Projectors OR 3300 Fuel"
+        "code": "2612C1",
+        "name": "[End-of-Year] Maritime Escort Force, Special Exercises!",
+        "desc": "Set the secretary with 2 Emergency Repair Personnel in her first and second slot, then secure 4 A-Rank+ victories in Exercises within the same day using a CVL/Akitsu Maru/Yamashio Maru/Kumano Maru/Shimane Maru, 4 DD and up to 1 additional ship, OR 2 DE and up to 4 additional ships.",
+        "memo": "\u27a3Rewards two Emergency Repair Goddesses\n\u00B6First choice: Either four Combat Rations OR four Screws OR five Type 94 Depth Charge Projectors\n\u00B6Second choice: Either a \u26054 Type 2 Depth Charge OR six Type 3 Depth Charge Projectors OR 3300 Steel",
+        "hash": 557689251
     },
     "1121": {
-        "code": "2512F1",
-        "name": "[End-Of-Year] Naval District General Cleaning! Happy New Year!",
-        "desc": "Have 8 Type 96 Fighters, 5 Type 94 Depth Charge Projectors and 2025 Steel. Scrap 11 Small Caliber Main Guns, 11 Medium Caliber Main Guns and 11 Reconnaissance Seaplanes.",
-        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either two Emergency Repair Personnel OR a Medal OR 2026 Fuel\n\u00B6Second choice: Either two Mamiya OR two Medals OR seven Screws"
+        "code": "2612F1",
+        "name": "[End-of-Year] Naval District General Cleaning! Happy New Year!",
+        "desc": "Have 8 Type 96 Fighters, 6 Type 94 Depth Charge Projectors and 2026 Fuel. Scrap 12 Small Caliber Main Guns, 12 Medium Caliber Main Guns and 12 Reconnaissance Seaplanes.",
+        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either three Emergency Repair Personnel OR two Medals OR six Type 22 Surface Radars\n\u00B6Second choice: Either thirty Furniture Box (Medium) OR three Arsenal Resource OR eight Screws",
+        "hash": -92236394
     },
     "1146": {
-        "code": "2512F2",
-        "name": "[End-Of-Year] Extended Cleaning & Special Resource Export I",
-        "desc": "Have 5 Smoke Generator (Smoke Screen), 25 Furniture Boxes (Small) and 2025 Ammo. Scrap 8 Dive Bombers, 8 Torpedo Bombers and 16 Torpedoes.",
-        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either 3200 Steel OR 3600 Fuel OR twentysix Development Materials\n\u00B6Second choice: Either thirty Buckets OR three Skilled Crew Members OR two Medals"
+        "code": "2612F2",
+        "name": "[End-of-Year] Extended Cleaning & Special Resource Export I",
+        "desc": "Have 6 Type 3 Depth Charge Projectors, 26 Furniture Box (Medium) and 2026 Steel. Scrap 9 Dive Bombers, 9 Torpedo Bombers and 18 Torpedoes.",
+        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either 4800 Steel OR 4800 Fuel OR twentyseven Flamethrowers\n\u00B6Second choice: Either two Hangar Expansions OR three Skilled Crew Members OR three Medals",
+        "hash": -1338630888
     },
     "1147": {
-        "code": "2512F3",
-        "name": "[End-Of-Year] Extended Cleaning & Special Resource Export II",
-        "desc": "Have 8 Type 13 Air Radars, 4 Type 21 Air Radars and 2025 Steel. Scrap 8 Large Caliber Main Guns, 16 Medium Caliber Main Guns and 20 Reconnaissance Seaplanes.",
-        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either 5000 Ammo OR 2026 Bauxite OR 5000 Fuel\n\u00B6Second choice: Either fortytwo Development Materials OR a \u26054 Type 42 Air Radar OR three New Model Artillery Armament Materials"
+        "code": "2612F3",
+        "name": "[End-of-Year] Extended Cleaning & Special Resource Export II",
+        "desc": "Have 6 Type 13 Air Radars, 6 Type 22 Surface Radars and 2026 Ammo. Scrap 8 Large Caliber Main Guns, 16 Medium Caliber Main Guns and 20 Seaplanes.",
+        "memo": "\u2718Consumes the items and resources.\n\u27a3Rewards:\n\u00B6First choice: Either 5500 Ammo OR 2027 Bauxite OR +1 Equipment Slot\n\u00B6Second choice: Either +4 Equipment Slots OR a \u26051 FuMO25 Radar OR seventy Flamethrowers",
+        "hash": 1452115505
     },
     "505": {
         "code": "Su01",
